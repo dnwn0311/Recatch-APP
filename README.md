@@ -18,6 +18,13 @@
 
   <br>
 
+  <a href="https://seungbeenyoo.github.io/Recatch-APP/ces2027-pitch/">
+    <img src="ces2027-pitch/images/preview.jpg" alt="ReCatch CES 2027 가상 부스 발표 시뮬레이션" width="100%">
+  </a>
+  <p>▲ <b>위 이미지를 클릭하면 <u>[발표 시뮬레이션 (CES 2027 가상 부스)]</u>이 열립니다.</b></p>
+
+  <br>
+
   <p>
     <img src="https://img.shields.io/badge/Service-Recatch-blue?style=for-the-badge" alt="Service"/>
     <img src="https://img.shields.io/badge/Domain-Fintech%20%2F%20AI-green?style=for-the-badge" alt="Domain"/>
@@ -25,6 +32,27 @@
   </p>
 
 </div>
+
+<hr>
+
+<h2>🎤 Pitch Simulation (발표 시뮬레이션) <sup>NEW</sup></h2>
+
+<p>
+  리캐치를 소개하기 위한 <b>3D 가상 CES 2027 부스 발표 시뮬레이션</b>을 만들어 이 저장소의 <code>ces2027-pitch/</code> 폴더에 추가했습니다.
+  기존 리캐치 앱 자료는 그대로 두고, 발표 시뮬레이션만 따로 더한 것입니다.
+</p>
+
+<ul>
+  <li><b>바로 보기</b>: <a href="https://seungbeenyoo.github.io/Recatch-APP/ces2027-pitch/">seungbeenyoo.github.io/Recatch-APP/ces2027-pitch/</a> → 시작 화면에서 <b>발표 시작 ▶</b></li>
+  <li><b>만든 계기</b>: 교육 프로그램 「생성형 AI 활용 해외마케팅 (CES 2027 연계)」 최종 발표</li>
+  <li><b>구성</b>: 입장 → 1인칭 부스 이동 → 왼쪽 벽(차별화) → 오른쪽 벽(기술) → NFC 없는 매장 · QR 청중 체험 → NFC 매장 · 태그 결제 → 마무리 (7장면)</li>
+  <li><b>청중 체험</b>: 5번 장면의 QR을 찍으면 이 저장소의 리캐치 앱 데모가 열리고, 홈에서 <b>재결제 체험</b>을 누르면 됩니다.</li>
+  <li><b>조작</b>: <code>→</code>·<code>Space</code>·포인터로 다음, <code>←</code>로 이전, <code>1</code>~<code>7</code> 장면 이동, <code>R</code> 다시, <code>F</code> 전체화면</li>
+</ul>
+
+<blockquote>
+  <i>발표 속 CES 2027 참가, 부스, 관람객, 시장 수치, NFC 태그 결제(ReCatch Tap) 등은 발표를 위해 만든 <b>가상 시나리오</b>이며, 리캐치 앱의 실제 기능이나 업데이트 버전이 아닙니다.</i>
+</blockquote>
 
 <hr>
 
@@ -178,8 +206,15 @@
 
 <h2>📁 Project Structure (프로젝트 구조)</h2>
 
-<pre><code>recatch-app/
-├── src/
-├── assets/
-├── docs/
+<pre><code>Recatch-APP/
+├── index.html            # 리캐치 웹 데모
+├── index_V1_ ~ V7.html   # 데모 이전 버전들
+├── Logo.png
+├── images/demo.png
+├── ces2027-pitch/        # 발표 시뮬레이션 (NEW)
+│   ├── index.html        # 시작 화면 + 장면 전환
+│   ├── scene1 · scene2 · sceneL · sceneR · sceneQR · sceneNFC · scene5 .html  # 7장면
+│   ├── sceneSurvey.html  # 발표 후 설문 QR 화면
+│   ├── images/           # 부스 벽 이미지(한/영), 미리보기
+│   └── sound/README.txt  # 문 열림 효과음 넣는 법
 └── README.md</code></pre>
